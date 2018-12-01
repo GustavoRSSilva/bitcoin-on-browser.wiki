@@ -1,4 +1,3 @@
 ## Welcome to the bitcoin-on-browser wiki!
 
-
-<img styles="width: 300px;" src="/images/bitcoin-on-browser.png" alt="Bitcoin on browser"/>
+[[https://raw.githubusercontent.com/wiki/GustavoRSSilva/bitcoin-on-browser/images/bitcoin-on-browser.png|Bitcoin on browser]]
